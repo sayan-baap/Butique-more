@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+:root{
+  --bg: #FAF7F3;
+  --brand: #4A2E15;
+  --brand-light: #D8A07D;
+  --mustard: #DDB76B;
+  --softblack: #111111;
+  --warmgray: #6D6D6D;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-cream text-warmgray font-sans;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+h1,h2,h3,h4{
+  font-family: 'Playfair Display', serif;
+  color: var(--softblack);
+}
+
+a { color: inherit; }
+
+/* small helpers */
+.container {
+  max-width: 1160px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
